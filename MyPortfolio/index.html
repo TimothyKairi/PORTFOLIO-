@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/96d7557916.js" crossorigin="anonymous"></script>
+
+  </head>
+
+  <body>
+    <div class="menu" id="menu">
+      <span id="close">
+        <!-- Cancel button -->
+        &times;
+      </span>
+
+      <ul>
+            <li><b><a href="index.html">Home</a></b></li>
+            <li><b><a href="about.html">About</a></b></li>
+            <li><b><a href="services.html">Services</a></b></li>
+            <li><b><a href="portfolio.html">Portfolio</a></b></li>
+            <li><b><a href="contacts.html">Contact</a></b></li>
+            <li><b><a href="faqs.html">FAQs</a></b></li>
+            <li><b><a href="blogs.html">My Blogs</a></b></li>
+            <li><b><a href="gallery.html">Gallery</a></b></li>
+            <li><b><a href="reviews.html">Reviews</a></b></li>
+            <li><b><a href="prices.html">Prices</a></b></li>
+            <li><b><a href="tutorials.html">Tutorials</a></b></li>
+            <li><b><a href="register.html">Register Now</a></b></li>
+
+      </ul>
+    </div>
+    <!-- header -->
+    <div id="header">
+      <div class="container">
+
+        <nav>
+          <img src="images/LogoT.png" class="logo">
+          <!-- <ul>
+            <li><b><a href="#">Home</a></b></li>
+            <li><b><a href="#">About</a></b></li>
+            <li><b><a href="#">Services</a></b></li>
+            <li><b><a href="#">Portfolio</a></b></li>
+            <li><b><a href="#">Contact</a></b></li>
+            <li><b><a href="#">FAQs</a></b></li>
+            <li><b><a href="#">My Blogs</a></b></li>
+            <li><b><a href="#">Gallery</a></b></li>
+
+          </ul> -->
+
+          <div class="hamburger" id="toggle">
+            <div></div>
+            <div></div>
+            <div></div>
+          </div>
+        </nav>
+
+
+        <div class="header-text">
+          <p>WEB/APP Developer</p>
+          <h1>Hi, I'm <span>Timothy</span><br> From Kenya</h1>
+
+        </div>
+      </div>
+    </div>
+      <!-- -----------------------copyright------------------------- -->
+      <div class="copyright">
+        <p>copyright <i class="fa-solid fa-copyright"></i>Timtech. Made with great precision. 2025<i
+            class="fa-solid fa-calendar"></i></p>
+      </div>
+    </div>
+    <script src="./main.js"></script>
+
+
+    <!-- scripts -->
+    <script>
+      var tablinks = document.getElementsByClassName('tab-links');
+      var tabcontents = document.getElementsByClassName('tab-contents');
+      function opentab(tabname) {
+        for (tablink of tablinks) {
+          tablink.classList.remove('active-link');
+        }
+        for (tabcontent of tabcontents) {
+          tabcontent.classList.remove('active-tab');
+        }
+        event.currentTarget.classList.add("active-link")
+        document.getElementById(tabname).classList.add("active-tab");
+      }
+
+    </script>
+
+  </body>
+
+</html>
